@@ -1,0 +1,84 @@
+{
+  "ui_languages": {
+    "tr": "Türkçe",
+    "en": "English",
+    "de": "Deutsch",
+    "fr": "Français",
+    "es": "Español",
+    "it": "Italiano",
+    "pt": "Português",
+    "ru": "Русский",
+    "ar": "العربية",
+    "zh": "中文",
+    "ja": "日本語",
+    "ko": "한국어"
+  },
+  "subtitle_languages": {
+    "tr": "Türkçe",
+    "en": "English",
+    "de": "Deutsch",
+    "fr": "Français",
+    "es": "Español",
+    "it": "Italiano",
+    "pt": "Português",
+    "nl": "Nederlands",
+    "ru": "Русский",
+    "pl": "Polski",
+    "ar": "العربية",
+    "cs": "Čeština",
+    "el": "Ελληνικά",
+    "hi": "हिन्दी",
+    "ja": "日本語",
+    "ko": "한국어",
+    "sv": "Svenska",
+    "no": "Norsk",
+    "da": "Dansk",
+    "fi": "Suomi",
+    "hu": "Magyar",
+    "ro": "Română",
+    "bg": "Български",
+    "uk": "Українська",
+    "sr": "Српски",
+    "hr": "Hrvatski",
+    "sk": "Slovenčina",
+    "sl": "Slovenščina",
+    "et": "Eesti",
+    "lv": "Latviešu",
+    "lt": "Lietuvių",
+    "ca": "Català",
+    "gl": "Galego",
+    "th": "ไทย",
+    "vi": "Tiếng Việt",
+    "id": "Bahasa Indonesia",
+    "ms": "Bahasa Melayu",
+    "he": "עברית",
+    "fa": "فارسی",
+    "ur": "اردو",
+    "bn": "বাংলা",
+    "ta": "தமிழ்",
+    "te": "తెలుగు",
+    "zh": "中文"
+  },
+  "offline_pack_sizes": {
+    "tiny": {
+      "label": "Hafif",
+      "approx_mb": 75
+    },
+    "base": {
+      "label": "Temel",
+      "approx_mb": 145
+    },
+    "small": {
+      "label": "Standart",
+      "approx_mb": 484
+    },
+    "medium": {
+      "label": "Yüksek",
+      "approx_mb": 1526
+    },
+    "turbo": {
+      "label": "En iyi",
+      "approx_mb": 2900
+    }
+  }
+}

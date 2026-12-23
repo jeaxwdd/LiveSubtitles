@@ -1,0 +1,133 @@
+Traducción en vivo y subtítulos dobles
+Traducir
+Subtítulos
+Modelos
+Ajustes
+Listo
+Abre un vídeo e inicia la traducción.
+Preparando
+Conectando con el dispositivo de audio.
+Abriendo el modelo de voz.
+Descargando el modelo de voz: {} %. Solo ocurre una vez.
+Escuchando
+Escuchando {}. Los subtítulos aparecen cuando alguien habla.
+Traduciendo
+Escuchando {}, traducido por {}
+Cambiando de modelo
+Este PC no daba abasto, se pasa a un modelo más rápido: {}
+Algo ha fallado
+Se volverá a intentar. Detalles: {}
+Sin audio
+Revisa la salida de audio; reintentando. Detalles: {}
+No se pudo traducir
+Se muestra el texto sin traducir. Revisa Internet o instala un paquete de idioma en Modelos.
+Atajo no disponible
+Lo usa otra aplicación: {}
+{} s de retraso
+Iniciar traducción
+Detener traducción
+Idioma hablado
+Detectar automáticamente
+Línea superior
+Línea inferior
+Mostrar la línea inferior
+¿Qué estás viendo?
+Película
+Directo
+Clase
+Espera al final de las frases; equilibrado para cine y series.
+Traduce en trozos cortos; retraso mínimo.
+No corta las frases largas; para charlas y clases.
+¿Dónde se traduce?
+Auto
+Web
+Sin conexión
+En este PC si hay un paquete de idioma; si no, en la web.
+Usa Google o MyMemory. El texto hablado se les envía.
+El texto no sale del PC. Necesita un paquete de idioma (Modelos).
+Mostrar subtítulos
+Arrastra el cuadro amarillo para colocar los subtítulos; tira del borde para cambiar el ancho.
+Mostrar antes de acabar la frase
+Posición en pantalla
+Arriba
+Centro
+Abajo
+Arrastrar en pantalla
+Terminar de mover
+Arrastra para mover, tira de un borde para ensanchar. Doble clic para terminar.
+Los subtítulos aparecen aquí
+Segundo idioma en esta línea
+Texto
+Tamaño del texto
+Opacidad
+Ancho
+Fuente
+Estilo
+Clásico
+Amarillo
+Claro
+Negrita
+Cursiva
+Fondo
+Contorno
+Reconocimiento de voz
+Los modelos grandes son más precisos pero más lentos. Cada uno se descarga una vez.
+Recomendado. Para este PC: {}
+Ligero
+Básico
+Estándar
+Alto
+Usar
+Elegido
+Velocidad
+Precisión
+Descargando el modelo: {} %
+Modelo listo: {}
+No se pudo descargar el modelo: {}
+Traducción sin conexión
+Con un paquete de idioma, esos idiomas se traducen al instante y sin Internet. Ocupan unos 100-500 MB.
+Descargar
+Descargando paquete: {} %
+Paquete listo: {}
+No hay paquete para este par de idiomas: {}
+No se pudo descargar el paquete: {}
+Los dos idiomas son iguales. Elige dos distintos.
+Quitar
+Idioma de la aplicación
+Súbelo si se confunde el idioma hablado; en caso de duda mantiene el último.
+Atajos
+Funcionan aunque otra aplicación esté delante.
+Iniciar / detener traducción
+Mostrar / ocultar subtítulos
+Una / dos líneas
+Cambiar de perfil
+Restablecer la posición
+Este PC
+Procesador
+Gráfica
+Memoria
+{}, {} núcleos
+{} GB, JeaxLiveSubtitles usa {} MB
+Modelo {}, {} núcleos
+En juegos a pantalla completa, elige el modo ventana sin bordes.
+JeaxLiveSubtitles ya está abierto.
+Buscar idioma
+{} %
+Carpeta de instalación
+No hacen falta permisos de administrador.
+Examinar…
+Abrir la aplicación al terminar
+Instalar
+Cancelar
+Copiando archivos…
+Creando accesos directos…
+Instalación completada
+La instalación no terminó
+JeaxLiveSubtitles está abierto. Ciérralo e inténtalo de nuevo.
+No hay espacio suficiente (se necesitan {} MB).
+No se pudo escribir el archivo. Elige otra carpeta.
+La carpeta no está vacía: {}
+Óptimo
+El modelo Óptimo usa la tarjeta gráfica y oye bien aunque haya voces o música de fondo. Si bajan los FPS en el juego, elija Básico.
+No se pudo descargar el modelo de voz. Revisa Internet; se volverá a intentar.
+No se pudo descargar el paquete. Revisa Internet e inténtalo de nuevo.

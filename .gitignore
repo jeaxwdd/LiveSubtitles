@@ -1,0 +1,14 @@
+__pycache__/
+.venv*/
+build/
+dist/
+dist_setup/
+dist_tmp
+.claude/
+.vscode/
+.ruff_cache/
+.test_profile/
+# yerel deneme dosyaları
+/_*.py
+/*.png
+/ui_diag2.txt

@@ -1,0 +1,133 @@
+Traduction en direct et sous-titres doubles
+Traduire
+Sous-titres
+Modèles
+Réglages
+Prêt
+Ouvrez une vidéo et lancez la traduction.
+Préparation
+Connexion au périphérique audio.
+Ouverture du modèle vocal.
+Téléchargement du modèle vocal : {} %. Une seule fois suffit.
+À l'écoute
+Écoute de {}. Les sous-titres apparaissent dès que quelqu'un parle.
+Traduction
+Écoute de {}, traduit par {}
+Changement de modèle
+Ce PC n'arrive pas à suivre, passage à un modèle plus rapide : {}
+Un problème est survenu
+Nouvel essai en cours. Détails : {}
+Aucun son
+Vérifiez la sortie audio ; nouvel essai en cours. Détails : {}
+Traduction impossible
+Texte affiché sans traduction. Vérifiez Internet ou installez un pack de langue dans Modèles.
+Raccourci indisponible
+Utilisé par une autre application : {}
+{} s de délai
+Lancer la traduction
+Arrêter la traduction
+Langue parlée
+Détection automatique
+Ligne du haut
+Ligne du bas
+Afficher la ligne du bas
+Que regardez-vous ?
+Film
+Direct
+Cours
+Attend la fin des phrases ; équilibré pour films et séries.
+Traduit par petits morceaux ; délai minimal.
+Garde les longues phrases entières ; pour cours et exposés.
+Où traduire ?
+Auto
+Web
+Hors ligne
+Sur ce PC si un pack de langue est installé, sinon sur le web.
+Utilise Google ou MyMemory. Le texte parlé leur est envoyé.
+Le texte reste sur ce PC. Nécessite un pack de langue (Modèles).
+Afficher les sous-titres
+Glissez le cadre jaune pour placer les sous-titres, tirez son bord pour changer la largeur.
+Afficher avant la fin de la phrase
+Position à l'écran
+En haut
+Au milieu
+En bas
+Déplacer à l'écran
+Terminer
+Glissez pour déplacer, tirez un bord pour élargir. Double-cliquez pour terminer.
+Les sous-titres apparaissent ici
+Deuxième langue sur cette ligne
+Texte
+Taille du texte
+Opacité
+Largeur
+Police
+Style
+Classique
+Jaune
+Clair
+Gras
+Italique
+Arrière-plan
+Contour
+Reconnaissance vocale
+Les grands modèles sont plus précis mais plus lents. Chacun se télécharge une fois.
+Recommandé. Pour ce PC : {}
+Léger
+Basique
+Standard
+Élevé
+Utiliser
+Choisi
+Vitesse
+Précision
+Téléchargement du modèle : {} %
+Modèle prêt : {}
+Échec du téléchargement du modèle : {}
+Traduction hors ligne
+Avec un pack de langue, ces langues sont traduites aussitôt, sans Internet. Un pack fait environ 100-500 Mo.
+Télécharger
+Téléchargement du pack : {} %
+Pack prêt : {}
+Aucun pack pour cette paire de langues : {}
+Échec du téléchargement du pack : {}
+Les deux langues sont identiques. Choisissez-en deux différentes.
+Supprimer
+Langue de l'application
+Augmentez si la langue parlée est confondue ; en cas de doute, la dernière est gardée.
+Raccourcis
+Ils fonctionnent même si une autre application est au premier plan.
+Lancer / arrêter la traduction
+Afficher / masquer les sous-titres
+Une / deux lignes
+Changer de profil
+Réinitialiser la position
+Ce PC
+Processeur
+Carte graphique
+Mémoire
+{}, {} cœurs
+{} Go, JeaxLiveSubtitles utilise {} Mo
+Modèle {}, {} cœurs
+En jeu plein écran, choisissez le mode fenêtre sans bordure.
+JeaxLiveSubtitles est déjà ouvert.
+Chercher une langue
+{} %
+Dossier d'installation
+Aucun droit d'administrateur requis.
+Parcourir…
+Ouvrir l'application après l'installation
+Installer
+Annuler
+Copie des fichiers…
+Création des raccourcis…
+Installation terminée
+Installation inachevée
+JeaxLiveSubtitles est ouvert. Fermez-le et réessayez.
+Espace disque insuffisant ({} Mo nécessaires).
+Impossible d'écrire le fichier. Choisissez un autre dossier.
+Le dossier n'est pas vide : {}
+Optimal
+Le modèle Optimal utilise la carte graphique et entend bien même avec des voix ou de la musique en fond. Si les FPS baissent en jeu, choisissez Basique.
+Échec du téléchargement du modèle vocal. Vérifiez Internet ; nouvel essai en cours.
+Échec du téléchargement du pack. Vérifiez Internet et réessayez.

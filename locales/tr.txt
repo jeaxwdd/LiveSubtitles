@@ -1,0 +1,133 @@
+Canlı çeviri ve çift altyazı
+Çeviri
+Altyazı
+Modeller
+Ayarlar
+Hazır
+Bir video açın ve çeviriyi başlatın.
+Hazırlanıyor
+Ses aygıtına bağlanılıyor.
+Konuşma tanıma modeli açılıyor.
+Konuşma tanıma modeli indiriliyor: %{}. Bu yalnızca ilk seferde olur.
+Dinliyor
+{} dinleniyor. Konuşma başlayınca altyazı çıkar.
+Çeviriyor
+{} dinleniyor, çeviri: {}
+Model değişiyor
+Bilgisayar yetişemedi, daha hızlı modele geçiliyor: {}
+Bir sorun oluştu
+Yeniden denenecek. Ayrıntı: {}
+Ses alınamıyor
+Ses çıkış aygıtını denetleyin; yeniden deneniyor. Ayrıntı: {}
+Çeviri yapılamadı
+Konuşma çevrilmeden gösteriliyor. İnterneti denetleyin veya Modeller sayfasından dil paketi kurun.
+Kısayol çalışmıyor
+Başka bir uygulama kullanıyor: {}
+{} sn gecikme
+Çeviriyi başlat
+Çeviriyi durdur
+Konuşulan dil
+Otomatik algıla
+Üst satır
+Alt satır
+Alt satırı göster
+Ne izliyorsunuz?
+Film
+Yayın
+Ders
+Cümlelerin bitmesini bekler; film ve dizi için dengeli.
+Kısa parçalarla çevirir; gecikme en az.
+Uzun cümleleri bölmez; anlatım ve eğitim için.
+Çeviri nerede yapılsın?
+Otomatik
+Web
+Çevrimdışı
+Dil paketi kuruluysa bu bilgisayarda, değilse webde çevirir.
+Google veya MyMemory ile çevirir. Konuşma metni bu servislere gider.
+Metin bilgisayardan çıkmaz. Modeller sayfasından dil paketi gerekir.
+Altyazı görünsün
+Altyazının yeri için sarı kutuyu sürükleyin, genişliği için kenarından çekin.
+Cümle bitmeden göster
+Ekrandaki yeri
+Üste al
+Ortala
+Alta al
+Ekranda sürükle
+Taşımayı bitir
+Sürükleyin, kenarından genişletin. Bitirmek için çift tıklayın.
+Altyazı burada görünür
+İkinci dil bu satırda
+Yazı
+Yazı boyutu
+Koyuluk
+Genişlik
+Yazı tipi
+Stil
+Klasik
+Sarı
+Açık
+Kalın
+İtalik
+Arka plan
+Kontur
+Konuşma tanıma
+Büyük model daha doğru ama daha yavaştır. Her model bir kez indirilir.
+Önerilen. Bu bilgisayar için: {}
+Hafif
+Temel
+Standart
+Yüksek
+Kullan
+Seçili
+Hız
+Doğruluk
+Model indiriliyor: %{}
+Model hazır: {}
+Model indirilemedi: {}
+Çevrimdışı çeviri
+Dil paketi kurunca o diller internetsiz ve anında çevrilir. Paketler yaklaşık 100-500 MB'tır.
+Paketi indir
+Paket indiriliyor: %{}
+Paket hazır: {}
+Bu dil çifti için paket yok: {}
+Paket indirilemedi: {}
+Aynı iki dil seçili. Farklı diller seçin.
+Kaldır
+Uygulamanın dili
+Konuşulan dil karışıyorsa artırın; emin olunamayınca son dilde kalır.
+Kısayollar
+Başka bir uygulama öndeyken de çalışır.
+Çeviriyi başlat / durdur
+Altyazıyı göster / gizle
+Tek / çift altyazı
+Kullanım profilini değiştir
+Altyazı konumunu sıfırla
+Bu bilgisayar
+İşlemci
+Ekran kartı
+Bellek
+{}, {} çekirdek
+{} GB, JeaxLiveSubtitles {} MB kullanıyor
+{} modeli, {} işlemci çekirdeği
+Tam ekran oyunlarda altyazı için kenarlıksız pencere modunu seçin.
+JeaxLiveSubtitles zaten açık.
+Dil ara
+%{}
+Kurulum klasörü
+Yönetici izni gerekmez.
+Gözat…
+Kurulum bitince uygulamayı aç
+Kur
+Vazgeç
+Dosyalar kopyalanıyor…
+Kısayollar oluşturuluyor…
+Kurulum tamamlandı
+Kurulum tamamlanamadı
+JeaxLiveSubtitles açık. Uygulamayı kapatıp yeniden deneyin.
+Diskte yeterli yer yok ({} MB gerekli).
+Dosyaya yazılamadı. Başka bir klasör seçin.
+Klasör boş değil: {}
+En iyi
+En iyi model ekran kartını kullanır; arkada başka konuşma veya müzik varken de iyi duyar. Oyunda FPS düşerse Temel'i seçin.
+Konuşma tanıma modeli indirilemedi. İnterneti denetleyin; yeniden denenecek.
+Paket indirilemedi. İnterneti denetleyip yeniden deneyin.

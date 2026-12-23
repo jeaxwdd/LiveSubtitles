@@ -1,0 +1,133 @@
+Live-Übersetzung und doppelte Untertitel
+Übersetzen
+Untertitel
+Modelle
+Einstellungen
+Bereit
+Öffnen Sie ein Video und starten Sie die Übersetzung.
+Wird vorbereitet
+Verbindung zum Audiogerät wird hergestellt.
+Sprachmodell wird geöffnet.
+Sprachmodell wird heruntergeladen: {} %. Das geschieht nur einmal.
+Hört zu
+{} wird abgehört. Untertitel erscheinen, sobald gesprochen wird.
+Übersetzt
+{} wird abgehört, übersetzt von {}
+Modell wird gewechselt
+Der PC kam nicht mit, Wechsel zu einem schnelleren Modell: {}
+Ein Problem ist aufgetreten
+Neuer Versuch folgt. Details: {}
+Kein Ton
+Prüfen Sie das Audiogerät; neuer Versuch läuft. Details: {}
+Übersetzung nicht möglich
+Der Text wird unübersetzt angezeigt. Prüfen Sie das Internet oder installieren Sie ein Sprachpaket unter Modelle.
+Tastenkürzel nicht verfügbar
+Von einer anderen App belegt: {}
+{} s Verzögerung
+Übersetzung starten
+Übersetzung stoppen
+Gesprochene Sprache
+Automatisch erkennen
+Obere Zeile
+Untere Zeile
+Untere Zeile zeigen
+Was sehen Sie?
+Film
+Stream
+Vortrag
+Wartet auf das Satzende; ausgewogen für Filme und Serien.
+Übersetzt in kurzen Stücken; geringste Verzögerung.
+Lässt lange Sätze ganz; für Vorträge und Unterricht.
+Wo soll übersetzt werden?
+Auto
+Web
+Offline
+Auf diesem PC, wenn ein Sprachpaket installiert ist, sonst im Web.
+Nutzt Google oder MyMemory. Der gesprochene Text wird dorthin gesendet.
+Der Text bleibt auf dem PC. Benötigt ein Sprachpaket unter Modelle.
+Untertitel zeigen
+Ziehen Sie den gelben Kasten an die gewünschte Stelle; am Rand ändern Sie die Breite.
+Vor dem Satzende zeigen
+Position auf dem Bildschirm
+Oben
+Mitte
+Unten
+Auf dem Bildschirm ziehen
+Verschieben beenden
+Ziehen zum Verschieben, am Rand verbreitern. Doppelklick zum Beenden.
+Hier erscheinen Untertitel
+Zweite Sprache in dieser Zeile
+Text
+Textgröße
+Deckkraft
+Breite
+Schriftart
+Stil
+Klassisch
+Gelb
+Hell
+Fett
+Kursiv
+Hintergrund
+Kontur
+Spracherkennung
+Größere Modelle sind genauer, aber langsamer. Jedes wird einmal heruntergeladen.
+Empfohlen. Für diesen PC: {}
+Leicht
+Basis
+Standard
+Hoch
+Nutzen
+Gewählt
+Tempo
+Genauigkeit
+Modell wird heruntergeladen: {} %
+Modell bereit: {}
+Modell konnte nicht geladen werden: {}
+Offline-Übersetzung
+Mit einem Sprachpaket werden diese Sprachen sofort und ohne Internet übersetzt. Pakete sind etwa 100-500 MB groß.
+Paket laden
+Paket wird geladen: {} %
+Paket bereit: {}
+Kein Paket für dieses Sprachpaar: {}
+Paket konnte nicht geladen werden: {}
+Beide Sprachen sind gleich. Wählen Sie zwei verschiedene.
+Entfernen
+App-Sprache
+Erhöhen, wenn die Sprache verwechselt wird; im Zweifel bleibt die letzte Sprache.
+Tastenkürzel
+Funktionieren auch, wenn eine andere App im Vordergrund ist.
+Übersetzung starten / stoppen
+Untertitel zeigen / ausblenden
+Eine / zwei Zeilen
+Profil wechseln
+Position zurücksetzen
+Dieser PC
+Prozessor
+Grafikkarte
+Speicher
+{}, {} Kerne
+{} GB, JeaxLiveSubtitles nutzt {} MB
+Modell {}, {} CPU-Kerne
+Für Untertitel über Vollbildspielen den randlosen Fenstermodus wählen.
+JeaxLiveSubtitles ist bereits geöffnet.
+Sprache suchen
+{} %
+Installationsordner
+Keine Administratorrechte nötig.
+Durchsuchen…
+App nach der Installation öffnen
+Installieren
+Abbrechen
+Dateien werden kopiert…
+Verknüpfungen werden erstellt…
+Installation abgeschlossen
+Installation nicht abgeschlossen
+JeaxLiveSubtitles ist geöffnet. Schließen Sie es und versuchen Sie es erneut.
+Nicht genug Speicherplatz ({} MB benötigt).
+Datei konnte nicht geschrieben werden. Wählen Sie einen anderen Ordner.
+Der Ordner ist nicht leer: {}
+Beste
+Das beste Modell nutzt die Grafikkarte und versteht auch bei Stimmen oder Musik im Hintergrund gut. Sinkt die FPS im Spiel, wählen Sie Basis.
+Das Sprachmodell konnte nicht geladen werden. Prüfen Sie das Internet; neuer Versuch folgt.
+Das Paket konnte nicht geladen werden. Prüfen Sie das Internet und versuchen Sie es erneut.

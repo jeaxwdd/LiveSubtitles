@@ -1,0 +1,133 @@
+Traduzione dal vivo e doppi sottotitoli
+Traduci
+Sottotitoli
+Modelli
+Impostazioni
+Pronto
+Apri un video e avvia la traduzione.
+Preparazione
+Connessione al dispositivo audio.
+Apertura del modello vocale.
+Download del modello vocale: {}%. Avviene una sola volta.
+In ascolto
+In ascolto di {}. I sottotitoli compaiono quando qualcuno parla.
+Traduzione in corso
+In ascolto di {}, tradotto da {}
+Cambio di modello
+Il PC non riusciva a stare al passo, passaggio a un modello più veloce: {}
+Si è verificato un problema
+Nuovo tentativo in arrivo. Dettagli: {}
+Nessun audio
+Controlla l'uscita audio; nuovo tentativo in corso. Dettagli: {}
+Traduzione non riuscita
+Il testo è mostrato senza traduzione. Controlla Internet o installa un pacchetto lingua in Modelli.
+Scorciatoia non disponibile
+Usata da un'altra app: {}
+{} s di ritardo
+Avvia traduzione
+Ferma traduzione
+Lingua parlata
+Rileva automaticamente
+Riga superiore
+Riga inferiore
+Mostra la riga inferiore
+Cosa stai guardando?
+Film
+Diretta
+Lezione
+Attende la fine delle frasi; equilibrato per film e serie.
+Traduce a piccoli pezzi; ritardo minimo.
+Non spezza le frasi lunghe; per lezioni e conferenze.
+Dove tradurre?
+Auto
+Web
+Offline
+Su questo PC se c'è un pacchetto lingua, altrimenti sul web.
+Usa Google o MyMemory. Il testo parlato viene inviato a loro.
+Il testo resta sul PC. Serve un pacchetto lingua (Modelli).
+Mostra sottotitoli
+Trascina il riquadro giallo per posizionare i sottotitoli, tira il bordo per cambiare la larghezza.
+Mostra prima della fine della frase
+Posizione sullo schermo
+In alto
+Al centro
+In basso
+Trascina sullo schermo
+Termina spostamento
+Trascina per spostare, tira un bordo per allargare. Doppio clic per finire.
+I sottotitoli appaiono qui
+Seconda lingua su questa riga
+Testo
+Dimensione testo
+Opacità
+Larghezza
+Carattere
+Stile
+Classico
+Giallo
+Chiaro
+Grassetto
+Corsivo
+Sfondo
+Contorno
+Riconoscimento vocale
+I modelli grandi sono più precisi ma più lenti. Ognuno si scarica una volta.
+Consigliato. Per questo PC: {}
+Leggero
+Base
+Standard
+Alto
+Usa
+Scelto
+Velocità
+Precisione
+Download del modello: {}%
+Modello pronto: {}
+Impossibile scaricare il modello: {}
+Traduzione offline
+Con un pacchetto lingua, quelle lingue si traducono subito e senza Internet. Ogni pacchetto è di circa 100-500 MB.
+Scarica
+Download del pacchetto: {}%
+Pacchetto pronto: {}
+Nessun pacchetto per questa coppia di lingue: {}
+Impossibile scaricare il pacchetto: {}
+Le due lingue sono uguali. Scegline due diverse.
+Rimuovi
+Lingua dell'app
+Aumenta se la lingua parlata viene confusa; nel dubbio resta l'ultima.
+Scorciatoie
+Funzionano anche con un'altra app in primo piano.
+Avvia / ferma traduzione
+Mostra / nascondi sottotitoli
+Una / due righe
+Cambia profilo
+Ripristina posizione
+Questo PC
+Processore
+Scheda grafica
+Memoria
+{}, {} core
+{} GB, JeaxLiveSubtitles usa {} MB
+Modello {}, {} core
+Nei giochi a schermo intero scegli la finestra senza bordi.
+JeaxLiveSubtitles è già aperto.
+Cerca lingua
+{}%
+Cartella di installazione
+Non servono diritti di amministratore.
+Sfoglia…
+Apri l'app al termine
+Installa
+Annulla
+Copia dei file…
+Creazione dei collegamenti…
+Installazione completata
+Installazione non completata
+JeaxLiveSubtitles è aperto. Chiudilo e riprova.
+Spazio su disco insufficiente (servono {} MB).
+Impossibile scrivere il file. Scegli un'altra cartella.
+La cartella non è vuota: {}
+Migliore
+Il modello Migliore usa la scheda grafica e sente bene anche con voci o musica in sottofondo. Se gli FPS calano nel gioco, scegliete Base.
+Impossibile scaricare il modello vocale. Controlla Internet; nuovo tentativo in arrivo.
+Impossibile scaricare il pacchetto. Controlla Internet e riprova.

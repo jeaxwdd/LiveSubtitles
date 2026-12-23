@@ -1,0 +1,133 @@
+Tradução ao vivo e legendas duplas
+Traduzir
+Legendas
+Modelos
+Configurações
+Pronto
+Abra um vídeo e inicie a tradução.
+Preparando
+Conectando ao dispositivo de áudio.
+Abrindo o modelo de voz.
+Baixando o modelo de voz: {}%. Isso só acontece uma vez.
+Ouvindo
+Ouvindo {}. As legendas aparecem quando alguém fala.
+Traduzindo
+Ouvindo {}, traduzido por {}
+Trocando de modelo
+Este PC não acompanhou, mudando para um modelo mais rápido: {}
+Algo deu errado
+Tentando novamente. Detalhes: {}
+Sem áudio
+Verifique a saída de áudio; tentando novamente. Detalhes: {}
+Não foi possível traduzir
+O texto aparece sem tradução. Verifique a Internet ou instale um pacote de idioma em Modelos.
+Atalho indisponível
+Usado por outro aplicativo: {}
+{} s de atraso
+Iniciar tradução
+Parar tradução
+Idioma falado
+Detectar automaticamente
+Linha de cima
+Linha de baixo
+Mostrar a linha de baixo
+O que você está assistindo?
+Filme
+Ao vivo
+Aula
+Espera o fim das frases; equilibrado para filmes e séries.
+Traduz em trechos curtos; menor atraso.
+Mantém frases longas inteiras; para aulas e palestras.
+Onde traduzir?
+Auto
+Web
+Offline
+Neste PC se houver um pacote de idioma; senão, na web.
+Usa Google ou MyMemory. O texto falado é enviado a eles.
+O texto não sai do PC. Precisa de um pacote de idioma (Modelos).
+Mostrar legendas
+Arraste a caixa amarela para posicionar as legendas; puxe a borda para mudar a largura.
+Mostrar antes do fim da frase
+Posição na tela
+Em cima
+No meio
+Embaixo
+Arrastar na tela
+Terminar de mover
+Arraste para mover, puxe uma borda para alargar. Clique duplo para terminar.
+As legendas aparecem aqui
+Segundo idioma nesta linha
+Texto
+Tamanho do texto
+Opacidade
+Largura
+Fonte
+Estilo
+Clássico
+Amarelo
+Claro
+Negrito
+Itálico
+Fundo
+Contorno
+Reconhecimento de voz
+Modelos maiores são mais precisos, mas mais lentos. Cada um é baixado uma vez.
+Recomendado. Para este PC: {}
+Leve
+Básico
+Padrão
+Alto
+Usar
+Em uso
+Velocidade
+Precisão
+Baixando o modelo: {}%
+Modelo pronto: {}
+Não foi possível baixar o modelo: {}
+Tradução offline
+Com um pacote de idioma, esses idiomas são traduzidos na hora e sem Internet. Cada pacote tem cerca de 100-500 MB.
+Baixar
+Baixando pacote: {}%
+Pacote pronto: {}
+Não há pacote para este par de idiomas: {}
+Não foi possível baixar o pacote: {}
+Os dois idiomas são iguais. Escolha dois diferentes.
+Remover
+Idioma do aplicativo
+Aumente se o idioma falado for confundido; na dúvida, mantém o último.
+Atalhos
+Funcionam mesmo com outro aplicativo na frente.
+Iniciar / parar tradução
+Mostrar / ocultar legendas
+Uma / duas linhas
+Trocar de perfil
+Redefinir posição
+Este PC
+Processador
+Placa de vídeo
+Memória
+{}, {} núcleos
+{} GB, JeaxLiveSubtitles usa {} MB
+Modelo {}, {} núcleos
+Em jogos em tela cheia, escolha o modo janela sem bordas.
+O JeaxLiveSubtitles já está aberto.
+Buscar idioma
+{}%
+Pasta de instalação
+Não precisa de permissão de administrador.
+Procurar…
+Abrir o aplicativo ao terminar
+Instalar
+Cancelar
+Copiando arquivos…
+Criando atalhos…
+Instalação concluída
+A instalação não terminou
+O JeaxLiveSubtitles está aberto. Feche-o e tente novamente.
+Espaço em disco insuficiente (são necessários {} MB).
+Não foi possível gravar o arquivo. Escolha outra pasta.
+A pasta não está vazia: {}
+Melhor
+O modelo Melhor usa a placa de vídeo e ouve bem mesmo com vozes ou música ao fundo. Se o FPS cair no jogo, escolha Básico.
+Não foi possível baixar o modelo de voz. Verifique a Internet; tentando novamente.
+Não foi possível baixar o pacote. Verifique a Internet e tente novamente.

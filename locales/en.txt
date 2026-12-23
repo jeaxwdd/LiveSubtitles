@@ -1,0 +1,133 @@
+Live translation and dual subtitles
+Translate
+Subtitles
+Models
+Settings
+Ready
+Open a video and start translating.
+Getting ready
+Connecting to the audio device.
+Opening the speech model.
+Downloading the speech model: {}%. This happens only once.
+Listening
+Listening to {}. Subtitles appear when someone speaks.
+Translating
+Listening to {}, translated by {}
+Changing model
+This PC could not keep up, switching to a faster model: {}
+Something went wrong
+Trying again. Details: {}
+No audio
+Check your audio output; trying again. Details: {}
+Could not translate
+Showing the speech untranslated. Check your internet or install a language pack on the Models page.
+Shortcut unavailable
+Used by another app: {}
+{} s delay
+Start translating
+Stop translating
+Spoken language
+Detect automatically
+Top line
+Bottom line
+Show the bottom line
+What are you watching?
+Movie
+Stream
+Lecture
+Waits for sentences to end; balanced for movies and series.
+Translates in short pieces for the least delay.
+Keeps long sentences whole, for talks and lessons.
+Where should it translate?
+Automatic
+Web
+Offline
+On this PC if a language pack is installed, otherwise on the web.
+Uses Google or MyMemory. The spoken text is sent to them.
+Text never leaves this PC. Needs a language pack from Models.
+Show subtitles
+Drag the yellow box to place subtitles, pull its edge to change the width.
+Show before the sentence ends
+Position on screen
+Top
+Middle
+Bottom
+Drag on screen
+Finish moving
+Drag to move, pull an edge to widen. Double-click to finish.
+Subtitles appear here
+Second language on this line
+Text
+Text size
+Darkness
+Width
+Font
+Style
+Classic
+Yellow
+Light
+Bold
+Italic
+Background
+Outline
+Speech recognition
+Larger models are more accurate but slower. Each downloads once.
+Recommended. For this PC: {}
+Light
+Basic
+Standard
+High
+Use
+Selected
+Speed
+Accuracy
+Downloading the model: {}%
+Model ready: {}
+Could not download the model: {}
+Offline translation
+With a language pack, those languages translate instantly without internet. Packs are about 100-500 MB.
+Download pack
+Downloading pack: {}%
+Pack ready: {}
+No pack for this language pair: {}
+Could not download the pack: {}
+Both languages are the same. Choose two different ones.
+Remove
+App language
+Raise this if the spoken language gets mixed up; when unsure it keeps the last one.
+Shortcuts
+They work while another app is in front.
+Start / stop translating
+Show / hide subtitles
+One / two lines
+Change what you're watching
+Reset subtitle position
+This PC
+Processor
+Graphics
+Memory
+{}, {} cores
+{} GB, JeaxLiveSubtitles uses {} MB
+{} model, {} CPU cores
+For subtitles over fullscreen games, choose borderless window mode.
+JeaxLiveSubtitles is already open.
+Search languages
+{}%
+Install folder
+No administrator rights needed.
+Browse…
+Open the app when setup finishes
+Install
+Cancel
+Copying files…
+Creating shortcuts…
+Setup complete
+Setup did not finish
+JeaxLiveSubtitles is open. Close it and try again.
+Not enough disk space ({} MB needed).
+Could not write the file. Choose another folder.
+The folder is not empty: {}
+Best
+The Best model uses the graphics card and hears well even with other voices or music behind. If your game loses FPS, choose Basic.
+Could not download the speech model. Check your internet; trying again.
+Could not download the pack. Check your internet and try again.

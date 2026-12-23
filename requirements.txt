@@ -1,0 +1,9 @@
+faster-whisper>=1.2,<2
+sentencepiece>=0.2
+httpx>=0.27
+soundcard>=0.4.5
+psutil>=5.9
+numpy>=1.26
+onnx>=1.16
+# onnxruntime'un DirectML'li hali: AMD/Intel ekran kartlari. Ikisi ayni klasore kurulur, son kurulan gecerlidir.
+onnxruntime-directml>=1.20
